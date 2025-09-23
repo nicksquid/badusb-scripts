@@ -1,3 +1,6 @@
+REM Note: Fork from https://github.com/hak5/bashbunny-payloads/blob/master/payloads/library/prank/Ascii-Prank/payload.txt
+REM Note: Currently unaltered
+
 ATTACKMODE STORAGE HID VID_0X05AC PID_0X021E
 
 LED R 300
