@@ -4,6 +4,7 @@ REM Description: Enters link depending on OS of target machine.
 REM Target: Windows or MacOS
 
 ATTACKMODE HID
+DELAY 200
 
 DETECT_OS()
 
@@ -12,6 +13,15 @@ IF ($_OS == WINDOWS) THEN
    HOLD WINDOWS
    STRING S
    RELEASE WINDOWS
+   STRING https://www.youtube.com/watch?v=xvFZjo5PgG0
+   ENTER
+   DELAY 200
+   STRING F
+  
 ELSE IF ($_OS == MACOS) THEN
-   
+         SPACE
+         STRING https://www.youtube.com/watch?v=xvFZjo5PgG0
+         ENTER
+         DELAY 200
+         STRING f
   
