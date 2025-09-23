@@ -1,0 +1,11 @@
+REM Title: Ducky-Rickroll
+REM Author: @Nicksquid
+REM Description: Enters link to video (interchangeable) on target machine.
+REM Target: MacOS
+
+ATTACKMODE HID
+DELAY 200
+SPACE
+STRING https://www.youtube.com/watch?v=xvFZjo5PgG0
+ENTER
+STRING f
