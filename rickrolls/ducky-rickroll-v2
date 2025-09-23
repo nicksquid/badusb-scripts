@@ -1,0 +1,17 @@
+REM Title: Ducky Rickroll (V2)
+REM Author: @Nicksquid
+REM Description: Enters link depending on OS of target machine.
+REM Target: Windows or MacOS
+
+ATTACKMODE HID
+
+DETECT_OS()
+
+IF ($_OS == WINDOWS) THEN
+   INJECT_MOD
+   HOLD WINDOWS
+   STRING S
+   RELEASE WINDOWS
+ELSE IF ($_OS == MACOS) THEN
+   
+  
